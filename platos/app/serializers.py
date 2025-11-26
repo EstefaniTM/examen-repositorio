@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from catalog.models import Platos
+from .models import Platos
 
 class PlatosSerializer(serializers.ModelSerializer):
     class Meta:
