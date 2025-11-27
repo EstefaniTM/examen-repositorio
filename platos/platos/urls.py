@@ -1,11 +1,10 @@
 
 from rest_framework.routers import DefaultRouter
-
-from . import views
 from django.urls import path, include
 
+from app.views.platos import PlatosViewSet
+
 router = DefaultRouter()
-router.register('patos', viewset='tarea')
-urlpatterns = [
-    path('api/', include('platos.urls'))
-]
+router.register(r'crearplatos', PlatosViewSet, basename='crearplatos')
+
+urlpatterns = router.urls

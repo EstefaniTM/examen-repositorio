@@ -1,5 +1,7 @@
 from rest_framework import serializers
-from .models import Platos
+from django.contrib.auth.models import User
+from app.models.models import Platos
+
 
 class PlatosSerializer(serializers.ModelSerializer):
     class Meta:
